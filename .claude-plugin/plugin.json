@@ -1,0 +1,26 @@
+{
+  "name": "hotwire-toolkit",
+  "version": "1.0.0",
+  "description": "Comprehensive toolkit for Hotwire and Hotwire Native development. Includes Turbo, Stimulus, and mobile integration tools.",
+  "author": {
+    "name": "Hotwire Toolkit Team",
+    "email": "contact@example.com"
+  },
+  "keywords": [
+    "hotwire",
+    "turbo",
+    "stimulus",
+    "hotwire-native",
+    "mobile",
+    "rails",
+    "ios",
+    "android",
+    "hybrid-app"
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/yourusername/hotwire-toolkit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/hotwire-toolkit.git"
+  }
+}
